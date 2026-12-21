@@ -1,237 +1,137 @@
-# 🌟 🚀 CaptionCrafty AI – Smart Caption & Blog Generator Powered by Gemini
+<h1 align="center">CaptionCrafty AI</h1>
 
-- CaptionCrafty AI is a full-stack, generative AI web app that creates platform-optimized social media captions and long-form blog content from an image, video, or simple text input.
-  
-- It’s powered by Google Gemini through Firebase Genkit and wrapped in a sleek, modern UI using Next.js and ShadCN.
+<p align="center">Create platform-specific social captions and blog content with a guided generative AI workflow.</p>
 
+<p align="center">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111827?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" />
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" />
+  <img alt="Genkit" src="https://img.shields.io/badge/Genkit-475569?style=flat-square&amp;logo=firebase&amp;logoColor=white" />
+</p>
 
-![Screenshot (276)](https://github.com/user-attachments/assets/7eed315e-a2d5-47a3-b7c4-6e2054bc9a26)
+<p align="center">
+  <a href="#getting-started">Getting started</a> · <a href="https://github.com/RohanShrivastava08/CaptionCrafty-AI/issues">Report an issue</a>
+</p>
 
-![Screenshot (277)](https://github.com/user-attachments/assets/378b80b7-24f0-4d28-ac24-aed597229039)
+![CaptionCrafty AI application preview](https://github.com/user-attachments/assets/7eed315e-a2d5-47a3-b7c4-6e2054bc9a26)
 
-![Screenshot (278)](https://github.com/user-attachments/assets/d0368a08-d672-4d1a-86ba-f783f0788dc6)
+## Overview
 
-![Screenshot (279)](https://github.com/user-attachments/assets/83f7305b-130f-4c7d-b143-ab5734fb0fa3)
+CaptionCrafty helps creators and marketers draft written content from a topic or media input. It combines configurable content options with Genkit flows and a responsive Next.js interface.
 
+## Key features
 
+- Caption generation for Instagram, LinkedIn, X and YouTube, plus blog content.
+- Text and media input for contextual writing.
+- Platform, tone/style and optional theme controls.
+- Generation and content refinement flows with structured outputs.
+- Responsive interface with light and dark theme support.
 
-## 📋 Table of Contents
-- Introduction
-- Features
-- Project Implementation Process
-- File Structure
-- Technology Stack
-- Installation
-- Usage
-- Screenshots
-- Contributing
-- License
-- Contact
+## Technology stack
 
-## 📘 Introduction
+| Layer | Technologies |
+| --- | --- |
+| Application | Next.js 15 · React 18 · TypeScript |
+| UI | Tailwind CSS · shadcn/ui · next-themes |
+| AI | Genkit · Google Gemini |
+| Validation | Zod |
 
-- CaptionCrafty AI revolutionizes how content creators, marketers, and influencers create text for digital platforms.
-- Instead of brainstorming for captions or blog ideas, simply upload an image/video or type a topic, and let the AI generate creative, platform-specific content for:
+## Architecture
 
-- Instagram, LinkedIn, X (Twitter), YouTube, or full Blog Posts
-
-- In tones like Professional, Casual, Funny, or Trendy
-
-- In paragraph or bullet format
-
-
-## ✨ Features
-
-🧠 Generative AI Writing
-→ Create high-quality social captions or full-length blogs using minimal input.
-
-📸 Media + Text Input
-→ Upload an image/video or enter a topic manually to start generating content.
-
-🌐 Platform-Specific Output
-→ Tailor your content to different platforms like Instagram, X, LinkedIn, YouTube, or Blogs.
-
-🎭 Tone & Mood Personalization
-→ Adjust voice and style: Professional, Trendy, Funny, or Casual.
-
-🧾 Format Control
-→ Choose between paragraph-style or bullet-point output.
-
-💡 Modern UI
-→ Responsive card-based layout with smooth animations, gradients, and dark/light modes.
-
-📤 Export & Reuse
-→ Easily copy or download content for sharing or reuse.
-
-## 🛠 Project Implementation Process
-
-#### 1. Input Flow
-- Upload image/video or enter a text topic
-- Select platform, tone, and format
-- Submit to trigger AI generation flow
-
-#### 2. AI Content Generation
-- Powered by generate-caption.ts Genkit flow
-- Uses Handlebars templating to dynamically insert user data
-- Supports both text and Base64-encoded media as inputs
-- Gemini model outputs structured JSON based on Zod schema
-
-#### 3. UI/UX Highlights
-- Smooth transitions using ShadCN + Tailwind CSS
-- Real-time state updates with React Hooks
-- Loading skeletons, error handling, and reset functionality
-- Responsive layout with dark/light support
-
-
-## 📁 File Structure
-
-```bash
-caption-crafty/
-├── src/
-│   ├── app/                 # App Router layouts, pages, global styles
-│   ├── components/
-│   │   ├── caption-generator.tsx   # Main interactive logic
-│   │   ├── features.tsx            # Landing section
-│   │   ├── layout/, ui/, etc.      # UI & layout components
-│   ├── ai/
-│   │   ├── flows/
-│   │   │   └── generate-caption.ts # Core Gemini prompt & flow
-│   │   ├── genkit.ts               # Genkit setup & model config
-│   ├── lib/                 # Utility functions
-│   ├── hooks/               # Custom React hooks
-│   └── types/               # Type definitions
-├── public/                  # Static assets (images, logos)
-├── .env.local               # Environment variables
-├── next.config.ts           # Next.js config
-├── tailwind.config.ts       # Tailwind theme setup
-└── README.md
-
-
+```text
+Topic or media → content preferences → generation flow → draft → review and refinement
 ```
 
-## 💻 Technology Stack
+## Getting started
 
-Category	Tech Used
+### 1. Clone and install
 
-🧠 AI Engine	Firebase Genkit + Google Gemini
-
-⚛️ Frontend	Next.js 15 (App Router), React 18
-
-🎨 Styling	Tailwind CSS, ShadCN UI
-
-🔠 Language	TypeScript
-
-✅ Form Validation	Zod + React Hook Form
-
-🧪 State	React Hooks
-
-🚀 Deployment	Vercel or Firebase Hosting
-
-
-## 🛠 Installation
-
-Follow these steps to set up and run the Techny project locally:
-
-#### 1. Clone the repository
+Use a compatible Node.js version (Node.js 22.12+ recommended) and npm. The repository includes a package lockfile.
 
 ```bash
-git clone https://github.com/your-username/caption-crafty.git
-cd caption-crafty
+git clone https://github.com/RohanShrivastava08/CaptionCrafty-AI.git
+cd CaptionCrafty-AI
+npm ci
 ```
 
-#### 2. Install dependencies
+### 2. Configure the application
 
-```bash
-npm install
-# or
-yarn install
-```
+Create `.env.local` in the repository root:
 
-#### 3. Set Up Environment Variables
-
-- Create a .env.local file in the root:
-
-```bash
+```dotenv
 GOOGLE_API_KEY=your_google_ai_api_key
 ```
 
-Get your API key at: Google AI Studio
+Obtain a Google AI API key and keep it on the server. The configured model is Gemini 2.0 Flash; if it is unavailable, review `src/ai/genkit.ts` and select a supported model.
 
-#### 4. Run Genkit (AI server)
-
-```bash
-npm run genkit:dev
-# or for hot reload
-npm run genkit:watch
-```
-
-### 5. Run the app
+### 3. Start the development server
 
 ```bash
 npm run dev
 ```
-Visit: http://localhost:9002
 
-## 🚀 Usage
-- Upload a media file or type a topic
-- Select platform, tone, and output format
-- Click “Generate”
-- Review and copy or download the output
-- Click “Start Over” to reset
+Open `http://localhost:9002` (or the URL printed by the development server).
 
-🤖 AI Capabilities
+Optional: run the Genkit developer UI in a separate terminal using `npm run genkit:dev` or `npm run genkit:watch`.
 
-| Feature           | AI Flow               | Input Type    | Output                     |
-| ----------------- | --------------------- | ------------- | -------------------------- |
-| Caption Generator | `generate-caption.ts` | Media or Text | Platform-optimized caption |
-| Blog Generator    | `generate-caption.ts` | Topic only    | Full blog content          |
+## Usage
 
+1. Enter a topic or select media using the uploader.
+2. Choose the platform and available content preferences.
+3. Generate a draft, review the result, and refine or reuse it as needed.
 
-## 📸 Screenshots
+## Project structure
 
-![Screenshot (280)](https://github.com/user-attachments/assets/8c883b55-d12d-47a1-860b-fd517a06613e)
-
-![Screenshot (279)](https://github.com/user-attachments/assets/83f7305b-130f-4c7d-b143-ab5734fb0fa3)
-
-![Screenshot (278)](https://github.com/user-attachments/assets/d0368a08-d672-4d1a-86ba-f783f0788dc6)
-
-![Screenshot (277)](https://github.com/user-attachments/assets/378b80b7-24f0-4d28-ac24-aed597229039)
-
-![Screenshot (276)](https://github.com/user-attachments/assets/7eed315e-a2d5-47a3-b7c4-6e2054bc9a26)
-
-![Screenshot (282)](https://github.com/user-attachments/assets/efad9219-9875-4d5d-817b-a50f23b6c00a)
-
-![Screenshot (281)](https://github.com/user-attachments/assets/3bb5a698-53c2-4044-bb13-96c04d9cd24c)
-
-
-
-## 🤝 Contributing
-We welcome community contributions! Follow the steps below to contribute:
-
-#### Fork the repository
-- Create a new branch:
-```bash
-git checkout -b feature/YourFeature
+```text
+src/app/                            # App Router and global styles
+src/components/caption-generator.tsx # Input and generation UI
+src/components/caption-card.tsx      # Result display
+src/components/file-uploader.tsx     # Media input
+src/ai/flows/generate-caption.ts     # Content generation
+src/ai/flows/tune-caption.ts         # Refinement flow
+src/ai/genkit.ts                     # Gemini configuration
+docs/                               # Project blueprint
 ```
 
-- Commit your changes:
-```bash
-git commit -m 'Add your feature'
-```
+## Available scripts
 
-- Push to the branch:
-```bash
-git push origin feature/YourFeature
-```
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | `next dev --turbopack -p 9002` |
+| `npm run genkit:dev` | `genkit start -- tsx src/ai/dev.ts` |
+| `npm run genkit:watch` | `genkit start -- tsx --watch src/ai/dev.ts` |
+| `npm run build` | `next build` |
+| `npm run start` | `next start` |
+| `npm run lint` | `next lint` |
+| `npm run typecheck` | `tsc --noEmit` |
 
-- Open a pull request with detailed explanations of your changes.
+## Additional screenshots
 
-## 📄 License
+<details>
+<summary>View 6 additional project screenshots</summary>
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+![CaptionCrafty AI screenshot 2](https://github.com/user-attachments/assets/378b80b7-24f0-4d28-ac24-aed597229039)
 
-## 📞 Contact
-For any questions or suggestions, feel free to reach out:
+![CaptionCrafty AI screenshot 3](https://github.com/user-attachments/assets/d0368a08-d672-4d1a-86ba-f783f0788dc6)
 
-- Email: rohansh0808@gmail.com
-- GitHub: Rohansh0808
+![CaptionCrafty AI screenshot 4](https://github.com/user-attachments/assets/83f7305b-130f-4c7d-b143-ab5734fb0fa3)
+
+![CaptionCrafty AI screenshot 5](https://github.com/user-attachments/assets/8c883b55-d12d-47a1-860b-fd517a06613e)
+
+![CaptionCrafty AI screenshot 6](https://github.com/user-attachments/assets/efad9219-9875-4d5d-817b-a50f23b6c00a)
+
+![CaptionCrafty AI screenshot 7](https://github.com/user-attachments/assets/3bb5a698-53c2-4044-bb13-96c04d9cd24c)
+
+</details>
+
+## Notes and limitations
+
+Generated text can be inaccurate or unsuitable for publication. Review it before posting. Media support and request size depend on the configured model and application validation. Do not upload private material unless you are comfortable sending it to the AI provider.
+
+## Contributing
+
+Issues and pull requests with a clear description are welcome. For larger changes, please discuss the proposal first.
+
+## Author
+
+**Rohan Shrivastava** · [GitHub](https://github.com/RohanShrivastava08) · [Portfolio](https://minimal-ai-portfolio.vercel.app/) · [Peerlist](https://peerlist.io/rohansh08)
