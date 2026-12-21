@@ -43,3 +43,8 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+# Keep environment secrets local; allow only the sample configuration
+.env
+.env.*
+!.env.example
