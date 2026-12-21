@@ -126,6 +126,8 @@ docs/                               # Project blueprint
 
 ## Notes and limitations
 
+If Gemini 3.8 Flash reports a service-unavailable error, the application makes one attempt with Gemini 3.5 Flash-Lite. Availability and quota still depend on the provider.
+
 Generated text can be inaccurate or unsuitable for publication. Review it before posting. Media support and request size depend on the configured model and application validation. Do not upload private material unless you are comfortable sending it to the AI provider.
 
 ## Contributing

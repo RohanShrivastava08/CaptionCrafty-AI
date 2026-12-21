@@ -8,7 +8,7 @@
  * - TuneCaptionOutput - The return type for the tuneCaption function.
  */
 
-import {ai} from '@/ai/genkit';
+import {ai, withModelFallback} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const TuneCaptionInputSchema = z.object({
@@ -58,7 +58,10 @@ const tuneCaptionFlow = ai.defineFlow(
     outputSchema: TuneCaptionOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
+    const {output} = await withModelFallback(
+      () => prompt(input),
+      () => prompt(input, {model: 'googleai/gemini-3.5-flash-lite'})
+    );
     return output!;
   }
 );
